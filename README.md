@@ -1,6 +1,6 @@
 # bbGuild - EverQuest 2
 
-**Current version:** 2.1.0
+**Version:** [![Latest Stable Version](https://img.shields.io/github/v/release/avatharbe/bbguildeq2)](https://github.com/avatharbe/bbguildeq2/releases)
 
 [![Tests](https://github.com/avatharbe/bbguildeq2/actions/workflows/tests.yml/badge.svg)](https://github.com/avatharbe/bbguildeq2/actions/workflows/tests.yml)
 
